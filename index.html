@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zinciri Kırma Planlayıcı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 Zinciri Kırma Günlük Planlayıcı</h1>
+
+<div id="stats">
+    <div class="stat-box">
+        <span id="monthlyChain">0</span> gün (Bu Ay)
+    </div>
+    <div class="stat-box">
+        <span id="yearlyChain">0</span> gün (Bu Yıl)
+    </div>
+</div>
+
+<div id="calendar"></div>
+
+<!-- Görev Ekle Modal -->
+<div id="taskModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <h3>Görev Ekle</h3>
+        <input id="taskInput" type="text" placeholder="Görev...">
+        <button id="addTaskBtn">Ekle</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
